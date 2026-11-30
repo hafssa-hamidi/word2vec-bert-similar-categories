@@ -54,7 +54,4 @@ python evaluation.py     # precision, recall, F1-score
 - Measuring semantic similarity with cosine similarity
 - Evaluating results with precision, recall and F1-score
 
-## Author
 
-**Hafssa Hamidi** – Software engineer (ENSA Marrakech), M2 student at Université de Lorraine
-[LinkedIn](https://www.linkedin.com/in/hafssa-hamidi-0a7593204)
